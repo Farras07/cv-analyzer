@@ -1,0 +1,4 @@
+.env
+.templates/node_modules
+.venv
+__pycache
