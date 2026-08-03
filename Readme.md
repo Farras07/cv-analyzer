@@ -1,7 +1,10 @@
 # AI CV/Resume Analyzer
-![AI Resume Analyzer Demo](./assets/demo.png)
+![AI Resume Analyzer Image](./assets/image.png)
 
 An intelligent resume analysis tool powered by AI that evaluates your resume against job descriptions and provides actionable insights for improvement.
+
+## Demo
+![AI Resume Analyzer Image](./assets/demo.mp4)
 
 ## 📋 Project Overview
 

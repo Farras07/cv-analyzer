@@ -1,8 +1,8 @@
 install-frontend:
-	cd templates && npm install
+	cd frontend && npm install
 
 install-backend:
-	pip install requirements.txt
+	pip install -r ./backend/requirements.txt
 
 run-dev: 
-	uvicorn app.main:app --reload && cd templates npm run dev
+	cd ./backend uvicorn app.main:app --reload
